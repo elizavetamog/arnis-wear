@@ -1,0 +1,633 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>ARNI WEAR Ø</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="ARNI WEAR Ø — одежда с чёткой формой. Топ с накидкой, корсет и юбка. Первые позиции доступны к заказу.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Inter+Tight:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Раскладка: чёрный hero с крупным словом, светлые полосы коллекции, ч/б фото, предметные карточки на сером. */
+:root{
+  --black:#0D0D0D; --ink:#161616; --paper:#F3F1EE; --stone:#E3E0DB; --mid:#8C8881; --line:rgba(22,22,22,.16);
+  --serif:'Cormorant Garamond','Cormorant',Georgia,serif;
+  --sans:'Inter Tight','Inter',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.wrap{width:100%;max-width:1240px;margin:0 auto;padding-left:max(24px,env(safe-area-inset-left,0px));padding-right:max(24px,env(safe-area-inset-right,0px))}
+.label{font-size:11px;letter-spacing:.26em;text-transform:uppercase;font-weight:500}
+.h2{font-family:var(--serif);font-weight:300;font-size:clamp(38px,5.4vw,68px);line-height:1.04;margin:0;letter-spacing:.005em;text-wrap:balance}
+.h2 em{font-style:italic}
+.link{display:inline-flex;align-items:center;gap:14px;text-decoration:none;font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:500;padding-bottom:8px;border-bottom:1px solid currentColor;width:fit-content}
+.link svg{width:22px;height:10px;flex:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 32px;border:1px solid var(--ink);background:var(--ink);color:var(--paper);font:500 12px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;text-decoration:none;cursor:pointer;transition:background .2s,color .2s}
+.btn:hover{background:transparent;color:var(--ink)}
+.btn.light{background:var(--paper);color:var(--black);border-color:var(--paper)}
+.btn.light:hover{background:transparent;color:var(--paper)}
+.btn.line{background:transparent;color:inherit}
+.btn.line:hover{background:var(--ink);color:var(--paper)}
+
+/* шапка */
+.top{position:absolute;inset:0 0 auto;z-index:10;color:#fff;padding-top:env(safe-area-inset-top,0px)}
+.top .wrap{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:84px;gap:16px}
+.nav{display:flex;gap:30px}
+.nav a,.top .cart{font-size:11px;letter-spacing:.22em;text-transform:uppercase;text-decoration:none;font-weight:500;opacity:.85}
+.nav a:hover,.top .cart:hover{opacity:1}
+.logo{display:flex;flex-direction:column;align-items:center;text-decoration:none;line-height:1}
+.logo b{font-weight:600;font-size:26px;letter-spacing:.3em;margin-right:-.3em}
+.logo small{font-size:9px;letter-spacing:.5em;margin-top:6px;margin-right:-.5em;font-weight:500;opacity:.8}
+.top .cart{justify-self:end;border:1px solid rgba(255,255,255,.55);padding:11px 20px}
+.top .cart:hover{background:#fff;color:var(--black)}
+
+/* hero */
+.hero{position:relative;background:var(--black);color:#fff;overflow:hidden;min-height:760px;display:flex;align-items:flex-end}
+.hero-img{position:absolute;right:0;top:0;bottom:0;width:58%}
+.hero-img img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;filter:grayscale(1) contrast(1.08) brightness(.92)}
+.hero-img::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--black) 0,rgba(13,13,13,.55) 22%,rgba(13,13,13,0) 55%),linear-gradient(0deg,rgba(13,13,13,.7),rgba(13,13,13,0) 35%)}
+.hero .wrap{position:relative;padding-top:150px;padding-bottom:84px}
+.hero-copy{display:flex;flex-direction:column;gap:26px;max-width:640px}
+.hero-word{font-family:var(--serif);font-weight:300;font-size:clamp(130px,22vw,300px);line-height:.8;margin:0 0 0 -.04em;letter-spacing:-.01em}
+.hero-sub{display:flex;align-items:center;gap:18px;font-size:13px;letter-spacing:.5em;font-weight:500;text-transform:uppercase}
+.hero-sub i{display:block;width:56px;height:1px;background:#fff;opacity:.6}
+.hero-note{margin:0;max-width:34ch;color:rgba(255,255,255,.72);font-size:15px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:28px;align-items:center;margin-top:8px}
+.hero-idx{position:absolute;left:max(24px,env(safe-area-inset-left,0px));bottom:84px;display:none}
+
+/* коллекция */
+.sec{padding-block:104px}
+.center{display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px;margin-bottom:56px}
+.center .label{color:var(--mid)}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.card{display:flex;flex-direction:column;gap:18px;text-decoration:none}
+.card .pic{aspect-ratio:4/5;background:var(--stone);overflow:hidden;position:relative}
+.card .pic img.photo{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.05);transition:transform .6s}
+.card .pic img.cut{position:absolute;inset:8% 14%;width:72%;height:84%;object-fit:contain;filter:drop-shadow(0 18px 20px rgba(0,0,0,.2));transition:transform .6s}
+.card:hover .pic img{transform:scale(1.03)}
+.card .row{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.card .name{font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:600}
+.card .row svg{width:26px;height:10px;flex:none}
+.card .price{font-size:15px;color:var(--mid);font-variant-numeric:tabular-nums;margin-top:-10px}
+
+/* топ + накидка */
+.prod{background:var(--stone)}
+.prod-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:72px;align-items:start}
+.gallery{display:grid;grid-template-columns:84px minmax(0,1fr);gap:16px;align-items:start}
+.thumbs{display:flex;flex-direction:column;gap:12px}
+.thumb{padding:0;border:1px solid transparent;background:var(--paper);cursor:pointer;aspect-ratio:3/4;overflow:hidden;opacity:.55;transition:opacity .2s,border-color .2s}
+.thumb img{width:100%;height:100%;object-fit:cover}
+.thumb[aria-current="true"],.thumb:hover{opacity:1}
+.thumb[aria-current="true"]{border-color:var(--ink)}
+.stage{aspect-ratio:4/5.1;overflow:hidden;background:var(--paper)}
+.stage img{width:100%;height:100%;object-fit:cover;transition:opacity .3s}
+.stage img.fade{opacity:0}
+.buy{display:flex;flex-direction:column;gap:26px;min-width:0}
+.buy .label{color:var(--mid)}
+.buy h3{margin:0;font-family:var(--serif);font-weight:300;font-size:clamp(38px,4.4vw,58px);line-height:1}
+.price-line{display:flex;align-items:baseline;gap:18px;flex-wrap:wrap;font-variant-numeric:tabular-nums}
+.price-line strong{font-weight:500;font-size:30px;letter-spacing:.01em}
+.tag{font-size:10px;letter-spacing:.24em;text-transform:uppercase;border:1px solid var(--ink);padding:5px 10px;font-weight:500}
+.lead{margin:0;max-width:50ch;color:#4a4742}
+.sw-head{display:flex;justify-content:space-between;gap:12px}
+.swatches{display:flex;gap:12px;margin-top:14px;flex-wrap:wrap}
+.sw{display:flex;align-items:center;gap:12px;padding:10px 18px 10px 10px;background:transparent;border:1px solid var(--line);cursor:pointer;font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:500;transition:border-color .2s}
+.sw:hover{border-color:var(--mid)}
+.sw[aria-pressed="true"]{border-color:var(--ink)}
+.dot{width:26px;height:26px;border-radius:50%;border:1px solid rgba(0,0,0,.25);flex:none}
+.facts{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.facts li{display:flex;justify-content:space-between;gap:20px;padding:13px 0;border-bottom:1px solid var(--line);font-size:14px}
+.facts li span:first-child{color:#5f5b55;flex:none}
+.facts li span:last-child{text-align:right}
+.buy .btn{width:100%;min-height:58px}
+.note{margin:0;font-size:13px;color:#5f5b55}
+
+/* корсет и юбка */
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.item{display:flex;flex-direction:column;gap:22px}
+.item .pic{background:var(--stone);aspect-ratio:5/6;position:relative;overflow:hidden}
+.item .pic img{position:absolute;inset:6% 18%;width:64%;height:88%;object-fit:contain;filter:drop-shadow(0 22px 24px rgba(0,0,0,.22))}
+.item .meta{display:flex;justify-content:space-between;align-items:flex-end;gap:20px}
+.item h3{margin:0;font-family:var(--serif);font-weight:300;font-size:44px;line-height:1}
+.item .p{font-size:22px;font-weight:500;font-variant-numeric:tabular-nums;white-space:nowrap}
+.item .btn{width:100%}
+
+.car{position:relative;background:var(--stone)}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.track::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;min-width:0;scroll-snap-align:start;aspect-ratio:4/5;position:relative;overflow:hidden}
+.slide img.ph{width:100%;height:100%;object-fit:cover}
+.slide.cut img{position:absolute;inset:6% 18%;width:64%;height:88%;object-fit:contain;filter:drop-shadow(0 22px 24px rgba(0,0,0,.22))}
+.cn{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border:1px solid rgba(255,255,255,.7);background:rgba(13,13,13,.55);color:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0}
+.cn:hover{background:var(--black)}
+.cn svg{width:10px;height:16px}
+.cn.prev{left:12px}.cn.next{right:12px}
+.dots{position:absolute;left:0;right:0;bottom:14px;display:flex;justify-content:center;gap:8px}
+.dots i{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.55);border:1px solid rgba(13,13,13,.35);transition:background .2s}
+.dots i.on{background:var(--black);border-color:var(--black)}
+
+/* полоса преимуществ */
+.strip{background:var(--black);color:#fff;padding-block:48px}
+.strip .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
+.perk{display:flex;gap:18px;align-items:center}
+.perk svg{width:38px;height:38px;flex:none;stroke:#fff;fill:none;stroke-width:1.2}
+.perk b{display:block;font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:600}
+.perk span{font-size:13px;color:rgba(255,255,255,.62)}
+
+/* образы */
+.looks{background:var(--black);color:#fff}
+.looks .center .label{color:rgba(255,255,255,.55)}
+.look-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.look{display:flex;flex-direction:column;gap:14px}
+.look img{aspect-ratio:3/4.2;width:100%;object-fit:cover;filter:grayscale(1) contrast(1.1)}
+.look span{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:rgba(255,255,255,.7)}
+
+/* о бренде */
+.about{display:grid;grid-template-columns:1fr 1fr;background:var(--stone)}
+.about img{width:100%;height:100%;min-height:480px;object-fit:cover;object-position:62% 25%;filter:grayscale(1) contrast(1.05)}
+.about-copy{display:flex;flex-direction:column;gap:26px;justify-content:center;padding:72px max(24px,6vw);max-width:640px}
+.about-copy .label{color:var(--mid)}
+.about-copy p{margin:0;max-width:44ch;color:#4a4742}
+
+/* как заказать */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));list-style:none;margin:0;padding:0;border-top:1px solid var(--ink)}
+.steps li{padding:26px 24px 8px 0;display:flex;flex-direction:column;gap:12px}
+.steps .n{font-family:var(--serif);font-weight:300;font-size:46px;line-height:1}
+.steps h3{margin:0;font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:600}
+.steps p{margin:0;font-size:14px;color:#5f5b55}
+
+/* условия */
+.terms{background:var(--black);color:#fff}
+.terms-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:72px}
+.terms h3{margin:0 0 22px;font-family:var(--serif);font-weight:300;font-size:40px;line-height:1.1}
+.terms dl{margin:0}
+.terms dl div{display:flex;justify-content:space-between;gap:24px;padding:15px 0;border-bottom:1px solid rgba(255,255,255,.2);font-size:15px}
+.terms dt{color:rgba(255,255,255,.65)}
+.terms dd{margin:0;text-align:right;font-variant-numeric:tabular-nums}
+.terms .note{color:rgba(255,255,255,.55);margin-top:16px}
+
+/* финал и подвал */
+.final{text-align:center}
+.final .wrap{display:flex;flex-direction:column;align-items:center;gap:30px}
+.final p{margin:0;color:#5f5b55;max-width:46ch}
+footer{background:var(--black);color:#fff;padding-block:48px calc(48px + env(safe-area-inset-bottom,0px))}
+footer .wrap{display:grid;grid-template-columns:1fr auto 1fr;gap:24px;align-items:center}
+footer .logo b{font-size:22px}
+footer .fl{display:flex;gap:24px;flex-wrap:wrap}
+footer .fl a,footer small{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.65);text-decoration:none}
+footer .fl a:hover{color:#fff}
+footer small{justify-self:end}
+
+/* документы */
+.docs-list{max-width:860px;margin:0 auto;border-top:1px solid var(--ink)}
+.docs-list details{border-bottom:1px solid var(--line)}
+.docs-list summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px 0;font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:600}
+.docs-list summary::-webkit-details-marker{display:none}
+.docs-list summary::after{content:"+";font-size:22px;font-weight:300;letter-spacing:0}
+.docs-list details[open] summary::after{content:"–"}
+.doc-body{padding:0 0 28px;font-size:14px;color:#3d3a36;display:flex;flex-direction:column;gap:12px}
+.doc-body h4{margin:10px 0 0;font-size:13px;font-weight:600}
+.doc-body p,.doc-body ul{margin:0}
+.doc-body ul{padding-left:20px;display:flex;flex-direction:column;gap:6px}
+.seller{max-width:860px;margin:28px auto 0;font-size:13px;color:#5f5b55;text-align:center}
+
+/* окно заказа */
+dialog#om{border:0;padding:0;width:min(560px,calc(100% - 24px));max-height:calc(100% - 24px);background:var(--paper);color:var(--ink);overflow:auto}
+dialog#om::backdrop{background:rgba(13,13,13,.72)}
+.om-in{position:relative;padding:36px max(24px,5vw) 32px;display:flex;flex-direction:column;gap:20px}
+.om-in h3{margin:0;font-family:var(--serif);font-weight:300;font-size:44px;line-height:1}
+.om-x{position:absolute;top:14px;right:14px;width:40px;height:40px;border:0;background:transparent;cursor:pointer;padding:0;display:flex;align-items:center;justify-content:center}
+.om-x svg{width:18px;height:18px}
+.opts{display:flex;flex-direction:column;border-top:1px solid var(--line)}
+.opt{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px 0;background:transparent;border:0;border-bottom:1px solid var(--line);cursor:pointer;text-align:left;font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:500}
+.opt .pr{font-variant-numeric:tabular-nums;letter-spacing:.04em;font-size:14px;font-weight:400}
+.opt::before{content:"";width:14px;height:14px;border-radius:50%;border:1px solid var(--ink);flex:none;margin-right:14px}
+.opt .t{flex:1}
+.opt[aria-checked="true"]::before{background:var(--ink);box-shadow:inset 0 0 0 3px var(--paper)}
+.sum{background:var(--stone);padding:14px 16px;font-size:14px;line-height:1.5;user-select:all}
+#om .btn{width:100%;min-height:56px}
+#om .note a{color:inherit}
+.done{color:var(--ink)!important;font-weight:500}
+.top button.cart{background:transparent;color:#fff;font-family:var(--sans);cursor:pointer}
+
+/* сообщение о копировании */
+.toast{position:fixed;left:50%;bottom:max(20px,env(safe-area-inset-bottom,0px));transform:translate(-50%,24px);z-index:50;width:min(560px,calc(100% - 32px));background:var(--black);color:#fff;padding:18px 20px;font-size:14px;line-height:1.5;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;white-space:pre-line}
+.toast.on{opacity:1;transform:translate(-50%,0);pointer-events:auto}
+.toast b{display:block;font-size:11px;letter-spacing:.22em;text-transform:uppercase;margin-bottom:6px;font-weight:600}
+
+@media (max-width:980px){
+  .nav{display:none}
+  .top .wrap{grid-template-columns:1fr auto}
+  .top .logo{align-items:flex-start}
+  .top .logo b{margin-right:0}
+  .hero{min-height:860px}
+  .hero-img{width:100%;bottom:auto;height:62%;opacity:.95}
+  .hero-img img{object-position:50% 38%!important}
+  .hero-img::after{background:linear-gradient(0deg,var(--black) 6%,rgba(13,13,13,.25) 60%,rgba(13,13,13,.55))}
+  .hero .wrap{padding-top:120px;padding-bottom:56px}
+  .sec{padding-block:68px}
+  .cards{grid-template-columns:minmax(0,1fr);gap:40px}
+  .card .pic{aspect-ratio:4/4.6}
+  .prod-grid{grid-template-columns:minmax(0,1fr);gap:40px}
+  .pair{grid-template-columns:minmax(0,1fr);gap:40px}
+  .strip .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .look-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .about{grid-template-columns:minmax(0,1fr)}
+  .about img{min-height:380px;max-height:520px}
+  .steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .terms-grid{grid-template-columns:minmax(0,1fr);gap:48px}
+  footer .wrap{grid-template-columns:minmax(0,1fr);justify-items:start}
+  footer small{justify-self:start}
+}
+@media (max-width:560px){
+  .gallery{grid-template-columns:minmax(0,1fr)}
+  .thumbs{flex-direction:row;order:2}
+  .thumb{width:64px}
+  .steps{grid-template-columns:minmax(0,1fr)}
+  .strip .wrap{grid-template-columns:minmax(0,1fr)}
+  .hero-word{font-size:34vw}
+  .item .meta{flex-direction:column;align-items:flex-start;gap:6px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+
+<header class="top">
+  <div class="wrap">
+    <nav class="nav" aria-label="Основное меню">
+      <a href="#collection">Коллекция</a>
+      <a href="#looks">Образы</a>
+      <a href="#about">О бренде</a>
+      <a href="#delivery">Доставка</a>
+    </nav>
+    <a class="logo" href="#top" aria-label="ARNI WEAR Ø"><b>ARNI</b><small>WEAR Ø</small></a>
+    <button class="cart" type="button" data-open="top">Заказать</button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero-img"><img src="hero-arni.jpg" alt="ARNI WEAR: корсет и юбка" style="object-position:50% 42%"></div>
+    <div class="wrap">
+      <div class="hero-copy">
+        <h1 class="hero-word">arni</h1>
+        <div class="hero-sub"><i></i>wear Ø</div>
+        <div class="hero-cta">
+          <a class="link" href="#collection">Смотреть коллекцию
+            <svg viewBox="0 0 22 10" fill="none" stroke="currentColor" stroke-width="1"><path d="M0 5h21M17 1l4 4-4 4"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="collection">
+    <div class="wrap">
+      <div class="center">
+        <span class="label">Первая коллекция · by Liza</span>
+        <h2 class="h2">Коллекция</h2>
+      </div>
+      <div class="cards">
+        <a class="card" href="#top-set">
+          <div class="pic"><img class="photo" src="lait2.jpg" alt="Топ с накидкой" style="object-position:50% 35%"></div>
+          <div class="row"><span class="name">Топ + накидка</span><svg viewBox="0 0 26 10" fill="none" stroke="currentColor" stroke-width="1"><path d="M0 5h25M21 1l4 4-4 4"/></svg></div>
+          <span class="price">5 950 ₽ · три цвета</span>
+        </a>
+        <a class="card" href="#pieces">
+          <div class="pic"><img class="cut" src="arni-korset.png" alt="Чёрный корсет"></div>
+          <div class="row"><span class="name">Корсет</span><svg viewBox="0 0 26 10" fill="none" stroke="currentColor" stroke-width="1"><path d="M0 5h25M21 1l4 4-4 4"/></svg></div>
+          <span class="price">6 500 ₽</span>
+        </a>
+        <a class="card" href="#pieces">
+          <div class="pic"><img class="cut" src="arni-skirt.png" alt="Чёрная юбка"></div>
+          <div class="row"><span class="name">Юбка</span><svg viewBox="0 0 26 10" fill="none" stroke="currentColor" stroke-width="1"><path d="M0 5h25M21 1l4 4-4 4"/></svg></div>
+          <span class="price">3 500 ₽</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec prod" id="top-set">
+    <div class="wrap prod-grid">
+      <div class="gallery">
+        <div class="thumbs" id="thumbs" role="group" aria-label="Фотографии"></div>
+        <div class="stage"><img id="stage" src="nuit0.jpg" alt="Топ ARNI WEAR, цвет Nuit"></div>
+      </div>
+      <div class="buy">
+        <div style="display:flex;flex-direction:column;gap:12px">
+          <span class="label">Топ + накидка</span>
+          <h3 id="pname">Nuit</h3>
+        </div>
+        <div class="price-line"><strong>5 950 ₽</strong><span class="tag">One size</span></div>
+        <p class="lead" id="pdesc"></p>
+        <div>
+          <div class="sw-head label"><span>Цвет</span><span id="pcolor" style="color:var(--mid)">Чёрный</span></div>
+          <div class="swatches" id="swatches"></div>
+        </div>
+        <ul class="facts">
+          <li><span>В комплекте</span><span>топ + накидка (съёмные рукава)</span></li>
+          <li><span>Размер</span><span>One size</span></li>
+          <li><span>Материал</span><span>вязаный трикотаж</span></li>
+          <li><span>Застёжка</span><span>на спине</span></li>
+          <li><span>Оформление</span><span>заказ, предоплата 100%</span></li>
+        </ul>
+        <button class="btn" type="button" id="orderTop">Заказать</button>
+        <p class="note">Нажимая кнопку, вы соглашаетесь с <a href="#docs">офертой и политикой конфиденциальности</a>. Текст заказа с выбранным цветом скопируется и откроется диалог с брендом. Вставьте текст и отправьте.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="pieces">
+    <div class="wrap">
+      <div class="center">
+        <span class="label">Корсет и юбка</span>
+        <h2 class="h2">Вместе или <em>по отдельности</em></h2>
+      </div>
+      <div class="pair">
+        <article class="item">
+          <div class="car" data-car>
+            <div class="track" tabindex="0" aria-label="Фотографии"><div class="slide cut"><img src="arni-korset.png" alt="Чёрный корсет"></div><div class="slide"><img class="ph" src="korset1.jpg" alt="Корсет на модели" style="object-position:50% 30%" loading="lazy"></div><div class="slide"><img class="ph" src="korset2.jpg" alt="Корсет на вешалке" style="object-position:50% 68%" loading="lazy"></div><div class="slide"><img class="ph" src="korset3.jpg" alt="Шнуровка корсета сзади" style="object-position:50% 62%" loading="lazy"></div></div>
+            <button class="cn prev" type="button" aria-label="Назад"><svg viewBox="0 0 12 20" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M10 1L2 10l8 9"/></svg></button>
+            <button class="cn next" type="button" aria-label="Вперёд"><svg viewBox="0 0 12 20" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M2 1l8 9-8 9"/></svg></button>
+            <div class="dots"></div>
+          </div>
+          <div class="meta"><h3>Корсет</h3><span class="p">6 500 ₽</span></div>
+          <button class="btn" type="button" data-open="korset">Заказать корсет</button>
+        </article>
+        <article class="item">
+          <div class="car" data-car>
+            <div class="track" tabindex="0" aria-label="Фотографии"><div class="slide cut"><img src="arni-skirt.png" alt="Чёрная юбка"></div><div class="slide"><img class="ph" src="skirt1.jpg" alt="Корсет и юбка на модели" style="object-position:50% 55%" loading="lazy"></div><div class="slide"><img class="ph" src="skirt2.jpg" alt="Юбка на вешалке" style="object-position:50% 62%" loading="lazy"></div><div class="slide"><img class="ph" src="skirt3.jpg" alt="Корсет и юбка на стойке" style="object-position:50% 55%" loading="lazy"></div></div>
+            <button class="cn prev" type="button" aria-label="Назад"><svg viewBox="0 0 12 20" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M10 1L2 10l8 9"/></svg></button>
+            <button class="cn next" type="button" aria-label="Вперёд"><svg viewBox="0 0 12 20" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M2 1l8 9-8 9"/></svg></button>
+            <div class="dots"></div>
+          </div>
+          <div class="meta"><h3>Юбка</h3><span class="p">3 500 ₽</span></div>
+          <button class="btn" type="button" data-open="skirt">Заказать юбку</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="strip" aria-label="Условия">
+    <div class="wrap">
+      <div class="perk">
+        <svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="14"/><path d="M20 11v10l7 4"/></svg>
+        <div><b>Заказ</b><span>Предоплата 100%</span></div>
+      </div>
+      <div class="perk">
+        <svg viewBox="0 0 40 40"><path d="M7 14l13-7 13 7v14l-13 7-13-7z"/><path d="M7 14l13 7 13-7M20 21v14"/></svg>
+        <div><b>Доставка</b><span>Москва и вся Россия</span></div>
+      </div>
+      <div class="perk">
+        <svg viewBox="0 0 40 40"><path d="M10 14h20v18H10z"/><path d="M15 14v-3a5 5 0 0 1 10 0v3"/></svg>
+        <div><b>Заказ</b><span>Онлайн, в пару кликов</span></div>
+      </div>
+      <div class="perk">
+        <svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="14"/><path d="M11 29L29 11"/></svg>
+        <div><b>One size</b><span>Один размер на топ + накидку</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec looks" id="looks">
+    <div class="wrap">
+      <div class="center">
+        <span class="label">Образы</span>
+        <h2 class="h2">Три цвета, <em>один силуэт</em></h2>
+      </div>
+      <div class="look-grid">
+        <figure class="look" style="margin:0"><img src="nuit0.jpg" alt="Nuit" style="object-position:50% 70%"><span>Nuit</span></figure>
+        <figure class="look" style="margin:0"><img src="lait2.jpg" alt="Lait" style="object-position:50% 40%"><span>Lait</span></figure>
+        <figure class="look" style="margin:0"><img src="ciel2.jpg" alt="Ciel" style="object-position:50% 40%"><span>Ciel</span></figure>
+        <figure class="look" style="margin:0"><img src="lait1.jpg" alt="Рукава снимаются" style="object-position:50% 30%"><span>Рукава снимаются</span></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <img src="nuit3.jpg" alt="Чёрный топ с высоким воротом">
+    <div class="about-copy">
+      <span class="label">О бренде</span>
+      <h2 class="h2">Тихая одежда.<br><em>Чёткая форма.</em></h2>
+      <p>Это не просто одежда, это искусство красоты фактуры и любви к стилю и силуэту. Первые позиции уже доступны к заказу.</p>
+      <a class="link" href="#order">Как заказать
+        <svg viewBox="0 0 22 10" fill="none" stroke="currentColor" stroke-width="1"><path d="M0 5h21M17 1l4 4-4 4"/></svg>
+      </a>
+    </div>
+  </section>
+
+  <section class="sec" id="order">
+    <div class="wrap">
+      <div class="center">
+        <span class="label">Как заказать</span>
+        <h2 class="h2">Четыре шага</h2>
+      </div>
+      <ol class="steps">
+        <li><span class="n">I</span><h3>Выберите вещь</h3><p>Топ с накидкой в одном из трёх цветов, корсет или юбка.</p></li>
+        <li><span class="n">II</span><h3>Нажмите «Заказать»</h3><p>Выберите вещь и цвет, готовый текст копируется, и открывается диалог с брендом.</p></li>
+        <li><span class="n">III</span><h3>Оплатите 100%</h3><p>Заказ оформляется после полной предоплаты. Реквизиты придут в диалоге.</p></li>
+        <li><span class="n">IV</span><h3>Получите заказ</h3><p>Курьером по Москве или СДЭК до пункта выдачи.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="sec terms" id="delivery">
+    <div class="wrap terms-grid">
+      <div>
+        <h3>Доставка по Москве и России</h3>
+        <dl>
+          <div><dt>Курьер в пределах МКАД</dt><dd>500 ₽</dd></div>
+          <div><dt>СДЭК до пункта выдачи</dt><dd>3–7 дней</dd></div>
+          <div><dt>Оплата доставки СДЭК</dt><dd>при получении</dd></div>
+        </dl>
+        <p class="note">Срок СДЭК зависит от адреса.</p>
+      </div>
+      <div>
+        <h3>Условия заказа</h3>
+        <dl>
+          <div><dt>Предоплата</dt><dd>100%</dd></div>
+          <div><dt>Топ + накидка</dt><dd>5 950 ₽</dd></div>
+          <div><dt>Корсет</dt><dd>6 500 ₽</dd></div>
+          <div><dt>Юбка</dt><dd>3 500 ₽</dd></div>
+        </dl>
+        <p class="note">Сроки отправки уточняйте в диалоге при заказе.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec final">
+    <div class="wrap">
+      <span class="label" style="color:var(--mid)">ARNI WEAR Ø</span>
+      <h2 class="h2">Заказы <em>открыты</em></h2>
+      <p>Выберите вещь и нажмите «Заказать». Мы ответим в диалоге и оформим заказ.</p>
+      <button class="btn" type="button" data-open="top">Заказать</button>
+    </div>
+  </section>
+
+  <section class="sec" id="docs" style="padding-top:0">
+    <div class="wrap">
+      <div class="center">
+        <span class="label">Документы</span>
+        <h2 class="h2">Условия и <em>политика</em></h2>
+      </div>
+      <div class="docs-list">
+        <details id="offer"><summary>Договор оферты</summary><div class="doc-body">
+          <p>Настоящий документ является публичной офертой продавца ARNI WEAR Ø (далее — Продавец) любому лицу (далее — Покупатель) заключить договор купли-продажи товаров, представленных на сайте.</p>
+          <h4>1. Заказ и заключение договора</h4>
+          <p>Заказ оформляется через форму заказа на сайте, которая переносит в личные сообщения Продавца. Договор считается заключённым с момента подтверждения заказа Продавцом и получения оплаты.</p>
+          <h4>2. Цена и оплата</h4>
+          <p>Цены указаны на сайте в рублях. Заказ оплачивается полностью (предоплата 100%) по реквизитам, которые Продавец направляет в диалоге.</p>
+          <h4>3. Доставка</h4>
+          <ul><li>Курьером в пределах МКАД — 500 ₽.</li><li>СДЭК до пункта выдачи — 3–7 дней, доставка оплачивается Покупателем при получении.</li></ul>
+          <h4>4. Возврат и обмен</h4>
+          <p>Покупатель вправе отказаться от товара в течение 7 дней после получения, если сохранены товарный вид, ярлыки и потребительские свойства. Расходы на обратную доставку несёт Покупатель. Товар надлежащего качества, изготовленный по индивидуальному заказу, возврату не подлежит. При обнаружении брака напишите Продавцу в личные сообщения.</p>
+          <h4>5. Ответственность и споры</h4>
+          <p>Стороны разрешают споры путём переговоров, при недостижении согласия — в порядке, установленном законодательством РФ.</p>
+        </div></details>
+        <details id="privacy"><summary>Политика конфиденциальности</summary><div class="doc-body">
+          <p>Мы уважаем вашу частную жизнь и обрабатываем только те данные, которые нужны для выполнения заказа.</p>
+          <h4>Какие данные мы собираем</h4>
+          <p>Имя, контактные данные, адрес и телефон для доставки, а также переписку по заказу в личных сообщениях.</p>
+          <h4>Зачем</h4>
+          <p>Для оформления, оплаты и доставки заказа, связи с вами по заказу. Данные не используются для других целей без вашего согласия.</p>
+          <h4>Передача третьим лицам</h4>
+          <p>Данные передаются только службе доставки (СДЭК, курьер) в объёме, необходимом для доставки. Мы не продаём и не передаём данные иным лицам.</p>
+          <h4>Хранение и ваши права</h4>
+          <p>Данные хранятся не дольше, чем нужно для исполнения заказа и требований закона. Вы можете запросить уточнение или удаление своих данных, написав нам в личные сообщения.</p>
+          <h4>Cookies</h4>
+          <p>Сайт не собирает персональные данные автоматически и не использует рекламные cookies.</p>
+        </div></details>
+        <details id="agreement"><summary>Пользовательское соглашение</summary><div class="doc-body">
+          <p>Используя сайт ARNI WEAR Ø, вы соглашаетесь с настоящими условиями.</p>
+          <ul>
+            <li>Все материалы сайта (фотографии, тексты, логотип, название) принадлежат ARNI WEAR Ø. Копирование и использование без письменного согласия запрещено.</li>
+            <li>Цвета на фото могут немного отличаться от реальных из-за настроек экрана.</li>
+            <li>Информация на сайте не является публичной офертой в части акций и наличия, пока заказ не подтверждён Продавцом.</li>
+            <li>Продавец вправе изменять сайт, цены и условия без предварительного уведомления.</li>
+          </ul>
+        </div></details>
+        <details id="consent"><summary>Согласие на обработку персональных данных</summary><div class="doc-body">
+          <p>Нажимая «Заказать» и отправляя данные для оформления заказа, вы даёте согласие на обработку своих персональных данных (имя, телефон, адрес, переписка) в целях исполнения заказа в соответствии с Политикой конфиденциальности. Согласие действует до исполнения заказа и может быть отозвано сообщением Продавцу.</p>
+        </div></details>
+      </div>
+      <p class="seller">Продавец: [укажите ФИО или ИП, ИНН, ОГРНИП] · Связь: через форму «Заказать» на сайте</p>
+    </div>
+  </section>
+</main>
+
+
+<footer>
+  <div class="wrap">
+    <div class="fl"><a href="#collection">Коллекция</a><a href="#order">Как заказать</a><a href="#delivery">Доставка</a><a href="#docs">Документы</a></div>
+    <a class="logo" href="#top" aria-label="ARNI WEAR Ø"><b>ARNI</b><small>WEAR Ø</small></a>
+    <small>© ARNI WEAR Ø · <a href="#offer" style="text-decoration:none">Оферта</a> · <a href="#privacy" style="text-decoration:none">Конфиденциальность</a></small>
+  </div>
+</footer>
+
+<dialog id="om" aria-labelledby="omt">
+  <div class="om-in">
+    <button class="om-x" type="button" aria-label="Закрыть" id="omx"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M3 3l14 14M17 3L3 17"/></svg></button>
+    <span class="label" style="color:var(--mid)">ARNI WEAR Ø</span>
+    <h3 id="omt">Оформить заказ</h3>
+    <div class="opts" id="omopts" role="radiogroup" aria-label="Вещь"></div>
+    <div id="omcolwrap">
+      <div class="label" style="color:var(--mid);margin-bottom:10px">Цвет</div>
+      <div class="swatches" id="omcols" style="margin-top:0"></div>
+    </div>
+    <div class="label" style="color:var(--mid)">Ваше сообщение</div>
+    <div class="sum" id="omsum"></div>
+    <button class="btn" type="button" id="omgo">Заказать</button>
+    <p class="note" id="omnote">Нажмите «Заказать»: сообщение скопируется и откроется диалог с брендом. Вставьте сообщение и отправьте. Нажимая кнопку, вы соглашаетесь с <a href="#offer" data-close>офертой</a> и <a href="#privacy" data-close>политикой конфиденциальности</a>.</p>
+    <p class="note done" id="omdone" hidden></p>
+  </div>
+</dialog>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* Ник бренда для диалога: поменяйте здесь, если он изменился */
+  var IG='la.etherea';
+  var igLink='https://ig.me/m/'+IG;
+
+  var colors={
+    nuit:{name:'Nuit',ru:'Чёрный',hex:'#161616',desc:'Глубокий чёрный. Топ и накидка в одном тоне.',
+      photos:[['nuit0.jpg','50% 75%'],['nuit2.jpg','50% 40%'],['nuit3.jpg','62% 30%']]},
+    lait:{name:'Lait',ru:'Молочный',hex:'#EFE8DF',desc:'Тёплый молочный. Хорошо сочетается с чёрным низом.',
+      photos:[['lait1.jpg','50% 30%'],['lait2.jpg','50% 40%'],['lait3.jpg','50% 40%']]},
+    ciel:{name:'Ciel',ru:'Светло-голубой',hex:'#C9D8E3',desc:'Светло-голубой, спокойный и холодный.',
+      photos:[['ciel1.jpg','50% 35%'],['ciel2.jpg','50% 40%'],['ciel3.jpg','66% 30%']]}
+  };
+  var cur='nuit',idx=0;
+  var $=function(i){return document.getElementById(i)};
+  var stage=$('stage'),thumbs=$('thumbs'),sw=$('swatches'),toast=$('toast'),tt;
+
+  Object.keys(colors).forEach(function(k){
+    var c=colors[k],b=document.createElement('button');
+    b.type='button';b.className='sw';b.dataset.k=k;
+    b.innerHTML='<span class="dot" style="background:'+c.hex+'"></span>'+c.name;
+    b.addEventListener('click',function(){cur=k;idx=0;render(true)});
+    sw.appendChild(b);
+  });
+  function show(){
+    var p=colors[cur].photos[idx];
+    stage.classList.add('fade');
+    setTimeout(function(){stage.src=p[0];stage.style.objectPosition=p[1];stage.alt='Топ ARNI WEAR, цвет '+colors[cur].name;stage.classList.remove('fade')},120);
+    [].forEach.call(thumbs.children,function(t,i){t.setAttribute('aria-current',i===idx?'true':'false')});
+  }
+  function render(anim){
+    var c=colors[cur];
+    $('pname').textContent=c.name;$('pcolor').textContent=c.ru;$('pdesc').textContent=c.desc;
+    [].forEach.call(sw.children,function(b){b.setAttribute('aria-pressed',b.dataset.k===cur?'true':'false')});
+    thumbs.innerHTML='';
+    c.photos.forEach(function(p,i){
+      var t=document.createElement('button');t.type='button';t.className='thumb';t.setAttribute('aria-label','Фото '+(i+1));
+      t.innerHTML='<img src="'+p[0]+'" alt="" style="object-position:'+p[1]+'">';
+      t.addEventListener('click',function(){idx=i;show()});
+      thumbs.appendChild(t);
+    });
+    if(anim){show()}else{var p=c.photos[0];stage.src=p[0];stage.style.objectPosition=p[1];thumbs.children[0].setAttribute('aria-current','true')}
+  }
+  render(false);
+
+  var om=$('om'),sel='top',items={
+    top:{name:'Топ + накидка',price:'5 950 ₽',t:function(){var c=colors[cur2];return 'топ + накидка ARNI WEAR, цвет '+c.name+' ('+c.ru.toLowerCase()+'), one size, 5 950 ₽'}},
+    korset:{name:'Корсет',price:'6 500 ₽',t:function(){return 'корсет ARNI WEAR, 6 500 ₽'}},
+    skirt:{name:'Юбка',price:'3 500 ₽',t:function(){return 'юбка ARNI WEAR, 3 500 ₽'}}
+  },cur2='nuit';
+  function msg(){return 'Здравствуйте! Хочу оформить заказ: '+items[sel].t()+'.'}
+  function draw(){
+    [].forEach.call($('omopts').children,function(b){b.setAttribute('aria-checked',b.dataset.k===sel?'true':'false')});
+    $('omcolwrap').hidden=sel!=='top';
+    [].forEach.call($('omcols').children,function(b){b.setAttribute('aria-pressed',b.dataset.k===cur2?'true':'false')});
+    $('omsum').textContent=msg();$('omdone').hidden=true;$('omnote').hidden=false;
+  }
+  Object.keys(items).forEach(function(k){
+    var b=document.createElement('button');b.type='button';b.className='opt';b.dataset.k=k;b.setAttribute('role','radio');
+    b.innerHTML='<span class="t">'+items[k].name+'</span><span class="pr">'+items[k].price+'</span>';
+    b.addEventListener('click',function(){sel=k;draw()});$('omopts').appendChild(b);
+  });
+  Object.keys(colors).forEach(function(k){
+    var c=colors[k],b=document.createElement('button');b.type='button';b.className='sw';b.dataset.k=k;
+    b.innerHTML='<span class="dot" style="background:'+c.hex+'"></span>'+c.name;
+    b.addEventListener('click',function(){cur2=k;draw()});$('omcols').appendChild(b);
+  });
+  function openOm(k){sel=k;cur2=cur;draw();if(om.showModal){om.showModal()}else{om.setAttribute('open','')}}
+  function closeOm(){if(om.close){om.close()}else{om.removeAttribute('open')}}
+  [].forEach.call(document.querySelectorAll('[data-open]'),function(b){b.addEventListener('click',function(){openOm(b.dataset.open)})});
+  $('orderTop').addEventListener('click',function(){openOm('top')});
+  $('omx').addEventListener('click',closeOm);
+  om.addEventListener('click',function(e){if(e.target===om)closeOm()});
+  [].forEach.call(om.querySelectorAll('[data-close]'),function(a){a.addEventListener('click',closeOm)});
+  $('omgo').addEventListener('click',function(){
+    var text=msg(),d=$('omdone');
+    window.open(igLink,'_blank','noopener');
+    function done(ok){d.textContent=ok?'Сообщение скопировано. Вставьте его в диалог и отправьте.':'Скопируйте сообщение выше, вставьте его в диалог и отправьте.';d.hidden=false;$('omnote').hidden=true}
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(function(){done(true)},function(){done(false)})}else{done(false)}
+  });
+})();
+</script>
+
+</body></html>
